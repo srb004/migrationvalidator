@@ -1,0 +1,23 @@
+# Dashboard Migration Validator - Python Dependencies
+
+# Core Framework
+streamlit>=1.28.0
+
+# Databricks & Spark
+pyspark>=3.5.0
+
+# Authentication
+msal>=1.24.0
+
+# HTTP Requests
+requests>=2.31.0
+
+# PDF Processing
+PyPDF2>=3.0.0
+
+# Optional: For enhanced logging (if needed)
+# python-json-logger>=2.0.7
+
+# Optional: For advanced PDF processing (if needed)
+# pypdf>=3.17.0
+# pdf2image>=1.16.3
